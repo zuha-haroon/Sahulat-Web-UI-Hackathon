@@ -1,0 +1,54 @@
+body{
+    background-color: #FFFFFF;
+    overflow-x: hidden;
+}
+.head{
+    position: relative;
+    left: -40px;
+}
+.btn1{
+    border: 4px solid #2E9B4F;
+    padding: 10px;
+    border-radius: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    right: 200px;
+    letter-spacing: 1px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.btn1:hover{
+    background-color: #2E9B4F;
+    color: #F3F8F4;
+    position: relative;
+    transition-duration: 0.4s;
+    transform: scale(1.05);
+    border: 4px solid #0F2A4A;
+    box-shadow: 3px 3px 10px rgba(128, 128, 128, 0.541);
+}
+.head1{
+    color: #0F2A4A;
+    font-size: 50px;
+    position: relative;
+    margin-top: 110px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-align: center;
+}
+.search-bar{
+    width: 550px;
+    height: 50px;
+    position: relative;
+    border: 5px solid #2E9B4F;
+    left: 580px;
+    border-radius: 15px;
+}
+.search-bar:focus{
+    background-color: #F3F8F4;
+}
+.card{
+    box-shadow: 5px 5px 10px gray;
+}
+.btn2{
+    border-radius: 11px;
+}
